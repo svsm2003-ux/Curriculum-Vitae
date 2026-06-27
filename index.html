@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharon Saavedra Medina | CV Interactivo</title>
+    <!-- Tailwind CSS para diseño de alta fidelidad -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* Transiciones para pestañas */
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Configuración de impresión optimizada para PDF de 1 página */
+        @media print {
+            body {
+                background: white;
+                color: black;
+                font-size: 10px;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-layout {
+                display: block !important;
+            }
+            .print-page {
+                width: 100%;
+                margin: 0;
+                padding: 1.2cm 1.5cm;
+                box-shadow: none;
+                background: white;
+            }
+            h1 { font-size: 18px !important; margin-bottom: 2px !important; }
+            h2 { font-size: 12px !important; margin-top: 8px !important; border-bottom: 1.5px solid #0f172a; padding-bottom: 2px; }
+            h3 { font-size: 10.5px !important; }
+            p, li { font-size: 9.5px !important; line-height: 1.35 !important; }
+            .grid-cols-2 {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- CABECERA DE LA APP (NO PRINT) -->
+    <header class="no-print bg-gradient-to-r from-slate-900 via-indigo-950 to-blue-900 text-white shadow-xl sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-indigo-500 text-white h-10 w-10 rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-indigo-500/30">
+                    SS
+                </div>
+                <div>
+                    <h1 class="font-extrabold text-sm tracking-wider uppercase">Sharon Saavedra Medina</h1>
+                    <p class="text-xs text-indigo-200">Ingeniería Mecatrónica & Banca Comercial</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="window.print()" class="bg-white/10 hover:bg-white/20 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all flex items-center gap-2 border border-white/10">
+                    <i class="fa-solid fa-file-pdf"></i> Imprimir / Guardar PDF
+                </button>
+                <a href="mailto:svsm2003@gmail.com" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all shadow-md shadow-indigo-600/20 flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i> Contactar
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENIDO INTERACTIVO (NO PRINT) -->
+    <main class="no-print max-w-6xl w-full mx-auto px-4 py-8 flex-grow">
+        <!-- Hero Section -->
+        <div class="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-100 mb-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+            <div class="space-y-3 max-w-2xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-xs font-bold tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span> Noveno Ciclo UTP
+                </div>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Sharon Saavedra Medina</h2>
+                <p class="text-slate-600 leading-relaxed text-sm md:text-base">
+                    Profesional orientada al sector bancario, regulación financiera y gestión comercial. Combino la rigurosidad analítica y la lógica estructurada de la <strong>Ingeniería Mecatrónica</strong> con una sólida experiencia en prospección comercial, evaluación crediticia, y el cumplimiento de altos estándares normativos del sector financiero.
+                </p>
+                <!-- Quick Contact Info -->
+                <div class="flex flex-wrap gap-4 pt-2 text-xs md:text-sm text-slate-500">
+                    <span class="flex items-center gap-2 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-100">
+                        <i class="fa-solid fa-location-dot text-indigo-600"></i> Callao, Perú
+                    </span>
+                    <a href="tel:+51991034494" class="flex items-center gap-2 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-100 hover:text-indigo-600 hover:border-indigo-200 transition-all">
+                        <i class="fa-solid fa-phone text-indigo-600"></i> (+51) 991 034 494
+                    </a>
+                    <a href="mailto:svsm2003@gmail.com" class="flex items-center gap-2 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-100 hover:text-indigo-600 hover:border-indigo-200 transition-all">
+                        <i class="fa-solid fa-envelope text-indigo-600"></i> svsm2003@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <!-- Key Metric Counters -->
+            <div class="grid grid-cols-2 gap-3 w-full md:w-auto min-w-[280px]">
+                <div class="bg-gradient-to-br from-indigo-50 to-indigo-100/50 p-4 rounded-2xl border border-indigo-100 text-center flex flex-col justify-center">
+                    <span class="block text-xl font-black text-indigo-950">SPLAFT & FATCA</span>
+                    <span class="text-[10px] font-semibold text-indigo-700/80 uppercase tracking-wider block mt-1">Cumplimiento Bancario</span>
+                </div>
+                <div class="bg-gradient-to-br from-indigo-50 to-indigo-100/50 p-4 rounded-2xl border border-indigo-100 text-center flex flex-col justify-center">
+                    <span class="block text-2xl font-black text-indigo-950">9no</span>
+                    <span class="text-[10px] font-semibold text-indigo-700/80 uppercase tracking-wider block mt-1">Ciclo Mecatrónica</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navegación por pestañas -->
+        <div class="flex border-b border-slate-200 mb-6 overflow-x-auto pb-px gap-1 md:gap-2">
+            <button onclick="switchTab('experiencia')" id="tab-btn-experiencia" class="tab-btn active px-4 py-3 text-sm font-semibold border-b-2 border-indigo-600 text-indigo-600 whitespace-nowrap focus:outline-none flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-briefcase"></i> Experiencia Laboral
+            </button>
+            <button onclick="switchTab('educacion')" id="tab-btn-educacion" class="tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-300 whitespace-nowrap focus:outline-none flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-graduation-cap"></i> Educación y Regulación (2026)
+            </button>
+            <button onclick="switchTab('habilidades')" id="tab-btn-habilidades" class="tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-300 whitespace-nowrap focus:outline-none flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-sliders"></i> Habilidades Clave
+            </button>
+            <button onclick="switchTab('proyecto')" id="tab-btn-proyecto" class="tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-300 whitespace-nowrap focus:outline-none flex items-center gap-2 transition-all">
+                <span class="relative flex h-2 w-2 mr-1">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                <i class="fa-solid fa-calculator"></i> Simulador de Crédito
+            </button>
+        </div>
+
+        <!-- CONTENIDO DE LAS PESTAÑAS -->
+        <div>
+            <!-- Pestaña 1: Experiencia -->
+            <div id="tab-experiencia" class="tab-content active space-y-6">
+                <!-- BANCOM -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:border-indigo-100 transition-all group">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="h-12 w-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:bg-indigo-600 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900">BANCOM (Banco de Comercio)</h3>
+                                <p class="text-sm font-medium text-indigo-600">Gestor de Convenios - Banca Personal</p>
+                            </div>
+                        </div>
+                        <span class="bg-indigo-50 text-indigo-700 text-xs px-3 py-1 rounded-full font-bold">
+                            Agosto 2025 - Junio 2026
+                        </span>
+                    </div>
+                    <ul class="space-y-2.5 text-slate-600 text-sm pl-4 list-disc marker:text-indigo-500">
+                        <li><strong>Prospección y Cierre Comercial:</strong> Participé en la captación y negociación de convenios comerciales institucionales para colocación estratégica de productos de banca personal.</li>
+                        <li><strong>Gestión de Cartera:</strong> Administré cuentas activas de clientes clave, diseñando relaciones de confianza que permitieron asegurar retención a largo plazo.</li>
+                        <li><strong>Análisis y Proyección:</strong> Desarrollé análisis de perfiles crediticios avanzados y proyecciones numéricas comerciales alineadas estrechamente a los KPIs mensuales.</li>
+                        <li><strong>Estrategia de Difusión:</strong> Impulsé la creación y distribución de material publicitario focalizado para optimizar la colocación de créditos y préstamos.</li>
+                    </ul>
+                </div>
+
+                <!-- ATU -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:border-indigo-100 transition-all group">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="h-12 w-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:bg-blue-600 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900">ATU (Autoridad de Transporte Urbano)</h3>
+                                <p class="text-sm font-medium text-blue-600">Orientadora</p>
+                            </div>
+                        </div>
+                        <span class="bg-blue-50 text-blue-700 text-xs px-3 py-1 rounded-full font-bold">
+                            Septiembre 2023 - Abril 2025
+                        </span>
+                    </div>
+                    <ul class="space-y-2.5 text-slate-600 text-sm pl-4 list-disc marker:text-blue-500">
+                        <li><strong>Gestión de Experiencia del Cliente (CX):</strong> Dirigí la orientación de usuarios y resolución de incidencias en estaciones del Metropolitano, optimizando el servicio de atención presencial y agilizando la gestión operativa.</li>
+                        <li><strong>Inclusión y accesibilidad:</strong> Diseñé estrategias de asistencia personalizada y acompañamiento especializado para pasajeros con discapacidad visual o movilidad reducida.</li>
+                        <li><strong>Comunicación efectiva:</strong> Implementé técnicas de comunicación interpersonal asertiva y mediación para resolver dudas, asegurando la calidad integral del servicio público.</li>
+                    </ul>
+                </div>
+
+                <!-- AGM SERVER -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:border-indigo-100 transition-all group">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="h-12 w-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900">AGM SERVER</h3>
+                                <p class="text-sm font-medium text-emerald-600">Ejecutiva de Ventas</p>
+                            </div>
+                        </div>
+                        <span class="bg-emerald-50 text-emerald-700 text-xs px-3 py-1 rounded-full font-bold">
+                            Junio 2021 - Junio 2023
+                        </span>
+                    </div>
+                    <ul class="space-y-2.5 text-slate-600 text-sm pl-4 list-disc marker:text-emerald-500">
+                        <li><strong>Venta Consultiva B2B:</strong> Comercialicé equipos biomédicos sofisticados logrando incrementar la participación de la marca en clínicas privadas y hospitales del sector salud.</li>
+                        <li><strong>Soporte Técnico:</strong> Realicé capacitaciones técnicas del funcionamiento de equipos a médicos y personal asistencial, garantizando una correcta instalación inicial y soporte postventa.</li>
+                        <li><strong>Fidelización:</strong> Gestioné relaciones comerciales clave que elevaron los niveles de recompra y recomendación institucional.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Pestaña 2: Educación y Normativa -->
+            <div id="tab-educacion" class="tab-content space-y-6">
+                <!-- Bloque de Regulación Financiera y Cumplimiento -->
+                <div class="bg-gradient-to-r from-slate-900 to-indigo-950 text-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="h-10 w-10 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-white">Especialización Regulatoria y Cumplimiento Bancario</h3>
+                            <p class="text-xs text-indigo-200">Formación avanzada para el entorno financiero y normativo (2026)</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-200 mt-4">
+                        <div class="bg-white/5 p-3 rounded-lg border border-white/10 space-y-1.5">
+                            <p class="font-semibold text-indigo-300"><i class="fa-solid fa-file-invoice-dollar mr-2"></i>Gestión Operativa e Integral</p>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li>Atención de reclamos y requerimientos bancarios.</li>
+                                <li>Educación financiera para la captación y fidelización sana.</li>
+                                <li>Manual de conducta y código de ética corporativo.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white/5 p-3 rounded-lg border border-white/10 space-y-1.5">
+                            <p class="font-semibold text-emerald-300"><i class="fa-solid fa-scale-balanced mr-2"></i>Cumplimiento, SPLAFT y Leyes Fiscales</p>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li>Cumplimiento normativo y SPLAFT General (Prevención de Lavado de Activos).</li>
+                                <li>Programación y aplicación de sistemas de prevención de delitos.</li>
+                                <li>Intercambio de Información Tributaria: CRS y Ley FATCA.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formación Universitaria -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                    <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-indigo-600"></i> Formación Universitaria
+                    </h3>
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-base">Universidad Tecnológica del Perú</h4>
+                            <p class="text-sm text-indigo-600 font-medium">Ingeniería Mecatrónica — Noveno Ciclo</p>
+                            <p class="text-xs text-slate-500 mt-1">Formación orientada a automatización, lógica de control, análisis cuantitativo, programación estructurada y bases de datos.</p>
+                        </div>
+                        <span class="bg-indigo-50 text-indigo-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-indigo-100 shrink-0">
+                            En curso (9no Ciclo)
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Certificaciones y Especializaciones Adicionales -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- PIT -->
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <span class="bg-indigo-50 text-indigo-700 text-[10px] font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider">Tecnología</span>
+                            <h4 class="font-bold text-slate-800 text-sm mt-3">Programa de Iniciación Tecnológica PIT</h4>
+                            <p class="text-xs text-slate-500 mt-1">Especialización intensiva en análisis de datos y lenguajes de programación estructurados.</p>
+                            <div class="flex flex-wrap gap-1 mt-3">
+                                <span class="bg-slate-50 border border-slate-100 text-slate-600 text-[10px] font-semibold px-2 py-0.5 rounded">Python</span>
+                                <span class="bg-slate-50 border border-slate-100 text-slate-600 text-[10px] font-semibold px-2 py-0.5 rounded">Java</span>
+                                <span class="bg-slate-50 border border-slate-100 text-slate-600 text-[10px] font-semibold px-2 py-0.5 rounded">Power BI</span>
+                                <span class="bg-slate-50 border border-slate-100 text-slate-600 text-[10px] font-semibold px-2 py-0.5 rounded">SQL</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-slate-400 font-bold mt-4 block">UTP (2025)</span>
+                    </div>
+
+                    <!-- P4H Bionics -->
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <span class="bg-emerald-50 text-emerald-700 text-[10px] font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider">Especialidad</span>
+                            <h4 class="font-bold text-slate-800 text-sm mt-3">3D Biomechanical Prostheses</h4>
+                            <p class="text-xs text-slate-500 mt-1">Curso enfocado en diseño, simulación biomecánica y análisis avanzado.</p>
+                        </div>
+                        <span class="text-xs text-slate-400 font-bold mt-4 block">P4H Bionics México (2022)</span>
+                    </div>
+
+                    <!-- Morris Miur -->
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <span class="bg-amber-50 text-amber-700 text-[10px] font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider">Diseño</span>
+                            <h4 class="font-bold text-slate-800 text-sm mt-3">Diseño Digital Básico</h4>
+                            <p class="text-xs text-slate-500 mt-1">Fundamentos del diseño de interfaz de usuario y usabilidad.</p>
+                        </div>
+                        <span class="text-xs text-slate-400 font-bold mt-4 block">Escuela Virtual Morris Miur (2020)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pestaña 3: Habilidades -->
+            <div id="tab-habilidades" class="tab-content space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Habilidades Blandas y Comerciales -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-5">
+                        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2 pb-2 border-b border-slate-100">
+                            <i class="fa-solid fa-chart-line text-indigo-600"></i> Comercial & Gestión de Riesgo
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Prospección Comercial y Gestión de Convenios</span>
+                                    <span class="text-indigo-600">Avanzado</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-600 h-full rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Evaluación de Riesgo Crediticio e Indicadores</span>
+                                    <span class="text-indigo-600">Avanzado</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-600 h-full rounded-full" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Cumplimiento Normativo Financiero (SPLAFT, FATCA)</span>
+                                    <span class="text-indigo-600">Especializado (2026)</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-600 h-full rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Atención de Reclamos y Gestión de Requerimientos</span>
+                                    <span class="text-indigo-600">Avanzado</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-600 h-full rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Habilidades Técnicas -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-5">
+                        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2 pb-2 border-b border-slate-100">
+                            <i class="fa-solid fa-code text-indigo-600"></i> Análisis Tecnológico y de Datos
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Análisis de Datos & Reportería (Power BI y SQL)</span>
+                                    <span class="text-indigo-600">Intermedio</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-500 h-full rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Lógica de Programación (Python & Java)</span>
+                                    <span class="text-indigo-600">Básico - Intermedio</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-500 h-full rounded-full" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Inglés Avanzado</span>
+                                    <span class="text-indigo-600">Fluidez Profesional</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-500 h-full rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                    <span>Hojas de Cálculo (Microsoft Excel)</span>
+                                    <span class="text-indigo-600">Intermedio</span>
+                                </div>
+                                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-500 h-full rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resumen de Valor -->
+                <div class="bg-gradient-to-r from-indigo-50 to-blue-50 border border-indigo-100 rounded-2xl p-5 flex flex-col md:flex-row items-center gap-4">
+                    <div class="h-10 w-10 shrink-0 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center font-bold">
+                        💡
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm">Sinergia Profesional Única</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed mt-0.5">
+                            Mis estudios de <strong>Mecatrónica</strong> me proporcionan una estructurada aptitud técnica y analítica, mientras que mi especialización en <strong>regulación, cumplimiento normativo (SPLAFT, CRS, FATCA)</strong> y experiencia comercial en banca garantizan una visión de negocio altamente segura, eficiente y orientada a resultados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pestaña 4: Demo interactiva -->
+            <div id="tab-proyecto" class="tab-content space-y-6">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 space-y-4">
+                    <div class="space-y-1">
+                        <span class="bg-emerald-50 text-emerald-800 text-[10px] font-extrabold px-2.5 py-1 rounded-full uppercase">Funcionalidad Integrada</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Simulador Financiero de Créditos Amortizados</h3>
+                        <p class="text-xs text-slate-500">
+                            Un prototipo programado para calcular las cuotas mediante el sistema francés de amortización. Demuestra mi destreza para unir análisis financiero y desarrollo interactivo.
+                        </p>
+                    </div>
+
+                    <!-- Layout del Simulador -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <!-- Inputs -->
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Monto del Préstamo (S/.)</label>
+                                <input id="loan-amount" type="number" value="20000" step="1000" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-indigo-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Plazo de Pago (Meses)</label>
+                                <select id="loan-term" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-indigo-500">
+                                    <option value="6">6 meses</option>
+                                    <option value="12" selected>12 meses</option>
+                                    <option value="18">18 meses</option>
+                                    <option value="24">24 meses</option>
+                                    <option value="36">36 meses</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Tasa Efectiva Anual (TEA %)</label>
+                                <input id="loan-tea" type="number" value="16.9" step="0.1" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-indigo-500">
+                            </div>
+                            <button onclick="calculateLoan()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-lg text-xs tracking-wider transition-all shadow-md shadow-indigo-600/15">
+                                <i class="fa-solid fa-calculator mr-1"></i> SIMULAR CRÉDITO
+                            </button>
+                        </div>
+
+                        <!-- Outputs / Resumen -->
+                        <div class="bg-indigo-950 text-white rounded-xl p-5 flex flex-col justify-between">
+                            <h4 class="font-bold text-xs tracking-wider text-indigo-300 uppercase mb-4">Evaluación de Cuotas</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <span class="text-xs text-indigo-200 block">Cuota Mensual Estimada:</span>
+                                    <span class="text-3xl font-extrabold text-white" id="out-monthly">S/. 1,378.11</span>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-indigo-900 text-xs">
+                                    <div>
+                                        <span class="text-indigo-200 block">Interés Total Estimado:</span>
+                                        <span class="font-bold text-sm text-white" id="out-total-interest">S/. 1,537.32</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-indigo-200 block">Costo Total:</span>
+                                        <span class="font-bold text-sm text-white" id="out-total-pay">S/. 21,537.32</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-[10px] text-indigo-300 mt-6 leading-relaxed">
+                                *Esta herramienta calcula la cuota fija mensual neta mediante el Método Francés. Permite visualizar de manera rápida e intuitiva escenarios comerciales de colocación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER DE LA HOJA INTERACTIVA (NO PRINT) -->
+    <footer class="no-print bg-slate-900 text-slate-400 py-6 border-t border-slate-800 text-center text-xs">
+        <p>© 2026 Sharon Saavedra Medina. Todos los derechos reservados.</p>
+        <p class="text-slate-500 mt-1">Perfil híbrido en Ingeniería, Regulación Financiera y Gestión Comercial Bancaria.</p>
+    </footer>
+
+    <!-- ========================================== -->
+    <!--  MAQUETA EXCLUSIVA DE IMPRESIÓN (PRINT ONLY) -->
+    <!-- ========================================== -->
+    <div class="print-layout hidden min-h-screen bg-white">
+        <div class="print-page">
+            <!-- Header clásico -->
+            <div class="border-b-4 border-slate-900 pb-2 mb-3.5 flex justify-between items-start">
+                <div>
+                    <h1 class="text-xl font-extrabold text-slate-900 tracking-tight">SHARON SAAVEDRA MEDINA</h1>
+                    <p class="text-indigo-700 text-[10px] font-extrabold tracking-wider uppercase mt-0.5">Ingeniería Mecatrónica (9no Ciclo) & Cumplimiento y Gestión Comercial Bancaria</p>
+                </div>
+                <div class="text-right text-[9.5px] text-slate-600 space-y-0.5">
+                    <p><i class="fa-solid fa-location-dot"></i> Callao, Perú</p>
+                    <p><i class="fa-solid fa-phone"></i> (+51) 991 034 494</p>
+                    <p><i class="fa-solid fa-envelope"></i> svsm2003@gmail.com</p>
+                </div>
+            </div>
+
+            <!-- Resumen Profesional -->
+            <div class="mb-3.5">
+                <h2 class="text-[10px] font-extrabold text-slate-950 uppercase tracking-wider border-b border-slate-400 pb-0.5 mb-1.5">Perfil Profesional</h2>
+                <p class="text-slate-700 text-justify text-[9.5px] leading-relaxed">
+                    Profesional cursando el noveno ciclo de Ingeniería Mecatrónica, con alta orientación al sector bancario, cumplimiento normativo y gestión comercial. Cuento con experiencia sólida en prospección estratégica, negociación B2B/B2C, colocación de productos financieros y análisis de riesgo de carteras. Destaco por mi pensamiento analítico derivado de la ingeniería, y por mi constante capacitación en políticas regulatorias, lo cual me permite estructurar relaciones comerciales éticas, seguras y altamente rentables.
+                </p>
+            </div>
+
+            <!-- Experiencia Profesional -->
+            <div class="mb-3.5">
+                <h2 class="text-[10px] font-extrabold text-slate-950 uppercase tracking-wider border-b border-slate-400 pb-0.5 mb-1.5">Experiencia Profesional</h2>
+                
+                <!-- BANCOM -->
+                <div class="mb-2.5">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="font-bold text-slate-900 text-[10px]">BANCOM (Banco de Comercio) — Gestor de Convenios (Banca Personal)</h3>
+                        <span class="text-slate-500 text-[9px]">Agosto 2025 - Junio 2026</span>
+                    </div>
+                    <ul class="list-disc pl-4 text-slate-600 text-[9px] space-y-0.5 mt-0.5">
+                        <li>Lideré la prospección, negociación de acuerdos y cierre formal de convenios comerciales institucionales para colocación de banca personal.</li>
+                        <li>Administré y fidelicé una cartera de clientes activos, asegurando retención a largo plazo e ingresos recurrentes para la institución.</li>
+                        <li>Realicé evaluaciones analíticas del perfil financiero de clientes de créditos y elaboré proyecciones de ventas de colocaciones mensuales.</li>
+                        <li>Diseñé estrategias de difusión comercial de alto impacto y supervisé campañas publicitarias para préstamos y productos crediticios.</li>
+                    </ul>
+                </div>
+
+                <!-- ATU -->
+                <div class="mb-2.5">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="font-bold text-slate-900 text-[10px]">ATU (Autoridad de Transporte Urbano) — Orientadora</h3>
+                        <span class="text-slate-500 text-[9px]">Septiembre 2023 - Abril 2025</span>
+                    </div>
+                    <ul class="list-disc pl-4 text-slate-600 text-[9px] space-y-0.5 mt-0.5">
+                        <li>Gestioné la atención al cliente presencial, la resolución de incidencias complejas y la optimización del flujo y experiencia del usuario en estaciones de alto tránsito.</li>
+                        <li>Diseñé e implementé protocolos de accesibilidad e inclusión personalizados para usuarios con discapacidad visual o física.</li>
+                        <li>Fomenté el uso de técnicas de comunicación asertiva y resolución de quejas en escenarios de alta exigencia, optimizando los estándares de calidad del servicio.</li>
+                    </ul>
+                </div>
+
+                <!-- AGM -->
+                <div>
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="font-bold text-slate-900 text-[10px]">AGM SERVER — Ejecutiva de Ventas (B2B)</h3>
+                        <span class="text-slate-500 text-[9px]">Junio 2021 - Junio 2023</span>
+                    </div>
+                    <ul class="list-disc pl-4 text-slate-600 text-[9px] space-y-0.5 mt-0.5">
+                        <li>Conduje las negociaciones y cierre comercial para el suministro de tecnología y equipamiento biomédico en hospitales y clínicas privadas.</li>
+                        <li>Desarrollé programas de capacitación técnica de postventa e instalación para el cliente final, impulsando un servicio integral.</li>
+                        <li>Consolidé relaciones directas con tomadores de decisiones clave, logrando un incremento sustancial en la fidelización de cartera.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Dos columnas finales: Educación e Habilidades -->
+            <div class="grid grid-cols-2 gap-5">
+                <!-- Columna Educación -->
+                <div>
+                    <h2 class="text-[10px] font-extrabold text-slate-950 uppercase tracking-wider border-b border-slate-400 pb-0.5 mb-1.5">Educación y Normativa</h2>
+                    
+                    <div class="mb-2">
+                        <h3 class="font-bold text-slate-900 text-[9.5px]">Especialización en Regulación Bancaria (2026)</h3>
+                        <p class="text-slate-600 text-[9px]">Estudios en: Atención de reclamos y requerimientos, Cumplimiento normativo, SPLAFT General, Programación de prevención de delitos, Manual de conducta y ética, Educación financiera, CRS y Ley FATCA.</p>
+                    </div>
+
+                    <div class="mb-2">
+                        <h3 class="font-bold text-slate-900 text-[9.5px]">Universidad Tecnológica del Perú</h3>
+                        <p class="text-slate-600 text-[9px]">Ingeniería Mecatrónica | Noveno Ciclo (En Curso)</p>
+                    </div>
+
+                    <div class="mb-1.5">
+                        <h3 class="font-bold text-slate-900 text-[9.5px]">UTP — Programa de Iniciación Tecnológica (PIT)</h3>
+                        <p class="text-slate-600 text-[9px]">Especialización en Python, Java, Power BI y SQL (2025)</p>
+                    </div>
+
+                    <div class="flex justify-between text-slate-600 text-[8.5px] italic">
+                        <span>P4H Bionics: Prostheses 3D (2022)</span>
+                        <span>Morris Miur: Diseño Digital (2020)</span>
+                    </div>
+                </div>
+
+                <!-- Columna Habilidades -->
+                <div>
+                    <h2 class="text-[10px] font-extrabold text-slate-950 uppercase tracking-wider border-b border-slate-400 pb-0.5 mb-1.5">Habilidades Clave</h2>
+                    <div class="space-y-1 text-slate-600 text-[9px]">
+                        <p><strong>Comerciales:</strong> Negociación B2B, cierre de convenios financieros, gestión de carteras clave, fidelización postventa.</p>
+                        <p><strong>Bancarias:</strong> Evaluación crediticia, análisis financiero de riesgo comercial, estructuración de soluciones.</p>
+                        <p><strong>Normativas:</strong> Cumplimiento normativo integral, políticas anti-lavado (SPLAFT), manuales éticos, CRS y FATCA.</p>
+                        <p><strong>Sistemas y Datos:</strong> SQL, Power BI, hojas de cálculo en Excel, lógica en Python y Java (básico).</p>
+                        <p><strong>Idiomas:</strong> Inglés Avanzado (Competencia conversacional y escrita).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGICA EN JAVASCRIPT -->
+    <script>
+        // Función para cambiar de pestañas en la UI interactiva
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active', 'border-indigo-600', 'text-indigo-600');
+                btn.classList.add('border-transparent', 'text-slate-500');
+            });
+
+            document.getElementById(`tab-${tabId}`).classList.add('active');
+            const targetBtn = document.getElementById(`tab-btn-${tabId}`);
+            targetBtn.classList.remove('border-transparent', 'text-slate-500');
+            targetBtn.classList.add('active', 'border-indigo-600', 'text-indigo-600');
+        }
+
+        // Lógica del simulador financiero (Método Francés de Amortización)
+        function calculateLoan() {
+            const amount = parseFloat(document.getElementById('loan-amount').value);
+            const termMonths = parseInt(document.getElementById('loan-term').value);
+            const tea = parseFloat(document.getElementById('loan-tea').value);
+
+            if (isNaN(amount) || isNaN(tea) || amount <= 0 || tea <= 0) {
+                return;
+            }
+
+            // Convertir TEA a TEM (Tasa Efectiva Mensual)
+            const tem = Math.pow((1 + (tea / 100)), (1 / 12)) - 1;
+
+            // Calcular Cuota Mensual usando método francés
+            const monthlyPayment = (amount * tem) / (1 - Math.pow(1 + tem, -termMonths));
+            const totalPayment = monthlyPayment * termMonths;
+            const totalInterest = totalPayment - amount;
+
+            // Formatear resultados
+            document.getElementById('out-monthly').innerText = 'S/. ' + monthlyPayment.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            document.getElementById('out-total-interest').innerText = 'S/. ' + totalInterest.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            document.getElementById('out-total-pay').innerText = 'S/. ' + totalPayment.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+
+        // Inicializar
+        window.onload = function() {
+            calculateLoan();
+        };
+    </script>
+</body>
+</html>
